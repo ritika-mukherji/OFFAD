@@ -2,7 +2,7 @@ function OFFAD( arg )
 %
 % Opening page: Start new study or load previous
 %
-% Author: Christian Harding 2022
+% Author: Christian Harding 2026 test
 % OFF Period Automated Detection (OFFAD) toolbox
 % christian.harding@sjc.ox.uk
 %
